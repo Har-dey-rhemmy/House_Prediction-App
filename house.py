@@ -12,6 +12,7 @@ except FileNotFoundError:
 # --- Main Streamlit App ---
 st.title("🏡 House Value Predictor")
 st.markdown("### Enter the housing features to get a price prediction.")
+st.write(' Median income has the highest impact on the prediction.')
 
 # Create the input forms
 st.sidebar.header("House Features")
@@ -39,4 +40,5 @@ if st.sidebar.button("Predict House Value"):
 # Display the prediction result
     st.header("Prediction Result:")
     st.success(f"The predicted house value is: ${predicted_value[0]:,.2f}")
-    st.markdown("### Note: This was trained on historical data and may not reflect current market conditions. Median income has the highest impact on the prediction.")
+
+    st.markdown("### Note: This was trained on historical data and may not reflect current market conditions.")
